@@ -529,6 +529,12 @@ via `go:embed` into the final executable.
 Modifying the `.go` files or anything under `handlers/templates` always requires
 re-running `go build .`.
 
+Or you can run all commands at once
+
+```bash
+go generate ./build.go
+```
+
 ## Changes
 
 See [CHANGELOG](CHANGELOG.md).
